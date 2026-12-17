@@ -35,6 +35,12 @@
 </p>
 
 <p align="center">
+	<a href="https://github.com/huizhang556/dujiao-next-erkai">
+		<img src="./assets/readme/pinned-dujiao-next-erkai.svg" width="100%" alt="huizhang556/dujiao-next-erkai project card">
+	</a>
+</p>
+
+<p align="center">
 	<a href="https://github.com/huizhang556/vx_data_watch">
 		<img src="./assets/readme/pinned-bbdown.svg" width="100%" alt="huizhang556/vx_data_watch project card">
 	</a>

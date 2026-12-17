@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+  <title id="title">dujiao-next-erkai project card</title>
+  <desc id="desc">Generated project card for the user's featured GitHub repository.</desc>
+  <defs><style>.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif}</style></defs>
+  <rect width="1200" height="220" rx="30" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <text class="sans" x="48" y="78" font-size="44" font-weight="700" fill="#F8FAFC">dujiao-next-erkai</text>
+  <text class="sans" x="48" y="119" font-size="18" fill="#CBD5E1">dujiao-next-erkai,基于</text>
+  <text class="sans" x="48" y="148" font-size="18" fill="#CBD5E1">dujiao-next二开版本。同步更...</text>
+  <g transform="rotate(-90 560 110)"><circle cx="560" cy="110" r="44" fill="none" stroke="#A78BFA" stroke-width="22" stroke-dasharray="168.46 108.00" stroke-dashoffset="0.00"/><circle cx="560" cy="110" r="44" fill="none" stroke="#60A5FA" stroke-width="22" stroke-dasharray="72.10 204.36" stroke-dashoffset="-168.46"/><circle cx="560" cy="110" r="44" fill="none" stroke="#F59E0B" stroke-width="22" stroke-dasharray="32.92 243.54" stroke-dashoffset="-240.57"/><circle cx="560" cy="110" r="44" fill="none" stroke="#34D399" stroke-width="22" stroke-dasharray="2.11 274.35" stroke-dashoffset="-273.49"/><circle cx="560" cy="110" r="44" fill="none" stroke="#22D3EE" stroke-width="22" stroke-dasharray="0.71 275.75" stroke-dashoffset="-275.60"/><circle cx="560" cy="110" r="44" fill="none" stroke="#64748B" stroke-width="22" stroke-dasharray="0.15 276.31" stroke-dashoffset="-276.31"/></g>
+  <circle cx="560" cy="110" r="30" fill="#111827"/>
+  <text class="sans" x="560" y="115" text-anchor="middle" font-size="12" font-weight="600" fill="#C4B5FD">Tech</text>
+  <g transform="translate(650,58)"><circle cx="5" cy="-5" r="5" fill="#A78BFA"/><text class="sans" x="18" y="0" font-size="14" fill="#C4B5FD">Go</text><text class="sans" x="130" y="0" font-size="14" text-anchor="end" fill="#94A3B8">60.9%</text></g><g transform="translate(650,83)"><circle cx="5" cy="-5" r="5" fill="#60A5FA"/><text class="sans" x="18" y="0" font-size="14" fill="#C4B5FD">Vue</text><text class="sans" x="130" y="0" font-size="14" text-anchor="end" fill="#94A3B8">26.1%</text></g><g transform="translate(650,108)"><circle cx="5" cy="-5" r="5" fill="#F59E0B"/><text class="sans" x="18" y="0" font-size="14" fill="#C4B5FD">TypeScript</text><text class="sans" x="130" y="0" font-size="14" text-anchor="end" fill="#94A3B8">11.9%</text></g><g transform="translate(650,133)"><circle cx="5" cy="-5" r="5" fill="#34D399"/><text class="sans" x="18" y="0" font-size="14" fill="#C4B5FD">Shell</text><text class="sans" x="130" y="0" font-size="14" text-anchor="end" fill="#94A3B8">0.8%</text></g><g transform="translate(650,158)"><circle cx="5" cy="-5" r="5" fill="#22D3EE"/><text class="sans" x="18" y="0" font-size="14" fill="#C4B5FD">CSS</text><text class="sans" x="130" y="0" font-size="14" text-anchor="end" fill="#94A3B8">0.3%</text></g><g transform="translate(650,183)"><circle cx="5" cy="-5" r="5" fill="#64748B"/><text class="sans" x="18" y="0" font-size="14" fill="#C4B5FD">Other</text><text class="sans" x="130" y="0" font-size="14" text-anchor="end" fill="#94A3B8">0.1%</text></g>
+  <g transform="translate(940,64)">
+    <text class="sans" font-size="26" font-weight="700" fill="#F8FAFC">0</text>
+    <text class="sans" y="26" font-size="14" fill="#94A3B8">Stars</text>
+    <g transform="translate(90,0)">
+      <text class="sans" font-size="26" font-weight="700" fill="#F8FAFC">0</text>
+      <text class="sans" y="26" font-size="14" fill="#94A3B8">Forks</text>
+    </g>
+  </g>
+</svg>
