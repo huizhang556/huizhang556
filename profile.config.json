@@ -33,6 +33,7 @@
   ],
   "featured_projects": [
     {"repo": "huizhang556/pc-video-player", "asset": "pinned-pc-video-player.svg"},
+    {"repo": "huizhang556/dujiao-next-erkai", "asset": "pinned-dujiao-next-erkai.svg"},
     {"repo": "huizhang556/vx_data_watch", "asset": "pinned-bbdown.svg"}
   ],
   "theme": {
